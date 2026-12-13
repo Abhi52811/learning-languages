@@ -1,0 +1,19 @@
+# Compiled binaries & build artifacts
+*.exe
+*.out
+*.o
+*.obj
+*.class
+tempCodeRunnerFile.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets & OS
+.env
+.DS_Store
+Thumbs.db

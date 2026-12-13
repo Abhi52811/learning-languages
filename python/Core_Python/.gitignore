@@ -1,0 +1,10 @@
+*.txt
+*.ico
+*.jpg
+*.pdf
+*.py
+files
+clutteredFolder
+venv/
+downloadImages
+sampleFiles
